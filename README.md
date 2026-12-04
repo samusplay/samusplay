@@ -1,28 +1,108 @@
-# 💫 About Me:
-### 👋 About Me<br><br>🔭 **I’m currently working on**  <br>- An **online eyewear store** (Full Stack project) using **Spring Boot + Angular + MySQL**, focused on clean REST APIs, authentication, and Dockerized environments.<br><br>👯 **I’m looking to collaborate on**  <br>- Projects as a **Junior Developer**, especially backend or full-stack applications using **Java/Spring Boot** or **Angular**.<br><br>🤝 **I’m looking for help with**  <br>- Improving **best practices**, **testing**, and **application architecture** in real-world projects.<br><br>🌱 **I’m currently learning**  <br>- **Next.js**, **NestJS**, **Node.js**, **Express**<br><br>💬 **Ask me about**  <br>- **Spring Boot**, **Angular**, **MySQL**, **Docker**, **Git**, **Django**<br>- Building REST APIs, JWT authentication, and full-stack CRUD applications.<br><br>⚡ **Fun fact**  <br>- I enjoy turning academic projects into real-world applications ready for production.<br>
+# 👋 Hola, soy Samuel Esteban Rodríguez
 
+**Desarrollador de software · DevOps** · Bogotá, Colombia 🇨🇴
 
-## 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/samuelrodriguez06.bsky.social) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-esteban-rodriguez-vargas-396207323/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:samuelrodriguezv389@gmail.com) 
+Me gusta convertir proyectos académicos en sistemas que se pueden desplegar y operar de verdad: APIs limpias, autenticación con JWT, contenedores e infraestructura como código.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Apache Groovy](https://img.shields.io/badge/Apache%20Groovy-4298B8.svg?style=for-the-badge&logo=Apache+Groovy&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Livewire](https://img.shields.io/badge/livewire-%234e56a6.svg?style=for-the-badge&logo=livewire&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=samusplay&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=samusplay&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=samusplay&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=samusplay&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=samusplay&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-esteban-rodriguez-vargas-396207323/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:samuelrodriguezv389@gmail.com)
+[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?logo=bluesky&logoColor=white)](https://bsky.app/profile/samuelrodriguez06.bsky.social)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=samusplay&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/samusplay) 
+## 🚀 Proyecto destacado: CampusStudy
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Plataforma de **microservicios** para organizar la vida académica (materias, grupos, tareas, notificaciones y estadísticas), desplegada en **Azure** con **Terraform**.
+
+```mermaid
+flowchart LR
+    U([Usuario]) --> FE[Frontend<br/>Next.js]
+    U --> GW[API Gateway<br/>FastAPI]
+    FE --> GW
+    GW --> S1[Auth · Spring Boot]
+    GW --> S2[Materias · .NET]
+    GW --> S3[Grupos · Spring Boot]
+    GW --> S4[Tareas · .NET]
+    GW --> S5[Notificaciones · NestJS]
+    GW --> S6[Estadísticas · Python]
+```
+
+- **8 servicios**, cada uno con **su propia base de datos** (PostgreSQL, SQL Server y MongoDB).
+- **Azure Container Apps**, Container Registry con identidad administrada y bases de datos administradas.
+- **Terraform** con un módulo reutilizable para las aplicaciones.
+- **GitLab CI/CD**: compilación, imagen, prueba de humo y publicación.
+- **Permisos por equipo** con Azure RBAC: cada equipo ve los logs de su propio servicio.
+- Pruebas **E2E** que verifican el recorrido completo a través del gateway.
+
+| Repositorio | Qué contiene |
+|---|---|
+| [`infra-Campusstudy`](https://github.com/samusplay/infra-Campusstudy) | Entorno local con Docker Compose y **documentación de la arquitectura** |
+| [`Tareas-campus`](https://github.com/samusplay/Tareas-campus) | Servicio de tareas en .NET 8 (vertical slices, MediatR, Polly) |
+| [`auth-service-campusStudy`](https://github.com/samusplay/auth-service-campusStudy) | Autenticación y usuarios con Spring Boot y JWT |
+| [`campusStudy-frontend`](https://github.com/samusplay/campusStudy-frontend) | Aplicación web con Next.js y Tailwind |
+| [`tests-campusstudy`](https://github.com/samusplay/tests-campusstudy) | Pruebas de extremo a extremo con pytest |
+
+---
+
+## 🌱 Ahora mismo
+
+- ☁️ Profundizando en **Azure**, **Terraform** y **Kubernetes**.
+- 🧱 Practicando arquitectura de microservicios y buenas prácticas de pruebas.
+- 📚 Aprendiendo **Next.js**, **NestJS** y **Node.js**.
+
+## 🤝 Busco
+
+- Oportunidades como **desarrollador junior** en backend, full-stack o DevOps.
+- Colaborar en proyectos con **Java / Spring Boot**, **.NET**, **Angular** o **Next.js**.
+
+## 💬 Pregúntame sobre
+
+Spring Boot · Angular · Docker · Git · GitLab CI · APIs REST y JWT · Azure Container Apps · Terraform
+
+---
+
+## 💻 Tecnologías
+
+**Backend**
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
+![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+
+**Frontend**
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+**Datos**
+![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**DevOps y nube**
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+
+---
+
+## 📊 Estadísticas de GitHub
+
+![Estadísticas](https://github-readme-stats.vercel.app/api?username=samusplay&theme=dark&hide_border=true&include_all_commits=false&count_private=false)
+![Lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=samusplay&theme=dark&hide_border=true&layout=compact)
+
+---
+
+<sub>☕ Si algo de lo que hago te sirvió, puedes [invitarme un café](https://paypal.me/samusplay).</sub>
